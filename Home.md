@@ -28,3 +28,4 @@ Identação no python(TAB) significa um bloco de código, em outras linguagens d
 https://github.com/CATATAU06/Notebook-Phyton/blob/main/3multiplicador.py
 
 2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
+https://github.com/CATATAU06/Notebook-Phyton/blob/main/4idade.py
