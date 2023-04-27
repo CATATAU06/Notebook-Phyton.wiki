@@ -53,4 +53,4 @@ R: define c = Character("NOME")
 
 3.4 - Como exibir a fala do personagem?
 
-R: Utilizamos de um unico caracter para identificar o personagem do jogo assim, quando por exemplo quiser chamar o persona com o caracter X, colocamos de modo assim; X= "Meu nome é Catatau".
+R: Utilizamos de um unico caracter para identificar o personagem do jogo assim, quando por exemplo quiser chamar o persona com o caracter X, colocamos de modo assim;` X= "Meu nome é Catatau".`
