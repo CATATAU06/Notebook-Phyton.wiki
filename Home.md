@@ -35,22 +35,22 @@ https://github.com/CATATAU06/Notebook-Phyton/blob/main/4idade.py
 ## 3 - Game RENPY
 Questões:
 
-3.1 - O que é RENPY?
+3.1 ** O que é RENPY?**
 
-R: OO Ren'Py Visual Novel Engine é uma ferramenta (motor de jogo) de construção de jogos open source que facilita a criação de visual novels, um sub-gênero de jogos de aventura, onde o jogador assume o lugar do personagem principal, cuja, interações se dão mais por escolhas narrativas.
-
+R: Renpy é uma Engine(biblioteca) para criação de games do tipo visual novel, utiliza a linguagem python
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
-R: Instalando-o pelo site oficial do software, e depois retirando do zip, iremos inicia-lo colocando sua linguagem em português. Logo em seguida clicamos em novo projeto e escolhemos: a pasta, o nome e a cor do projeto. Com tudo pronto o projeto já esta contido em uma pasta com o nome concedido ao tal.
-
-
+R: acessamos o site oficial do renpy, realizamos o download, em seguida, descompactamos a pasta zip do jogo, e instalamos, , descompactada e mandamos a pasta game para um pasta vazia em seguida, entramos na pasta renpy.exe e passamos pelas configurações iniciais, clicamos em criar novo projeto e seguimos os passos que é pedido um dos passos é selecionar uma pasta ( no caso a que criamos e jogamos a pasta game dentro), abrimos a pasta criada no vs code estúdio, lá é possível fazer as mudanças e os acréscimos no game.
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R: define c = Character("NOME")
-
+R: define i = Character('nome')
+ define s = Character('nome')
 
 3.4 - Como exibir a fala do personagem?
 
-R: Utilizamos de um unico caracter para identificar o personagem do jogo assim, quando por exemplo quiser chamar o persona com o caracter X, colocamos de modo assim;` X= "Meu nome é Catatau".`
+R: é preciso anunciar qual personagem vai falar usando comando:
+
+show  nome do personagem
+em seguida digitar o "Character " que define o personagem e na mesma linha escrever dentro de aspas a fala
