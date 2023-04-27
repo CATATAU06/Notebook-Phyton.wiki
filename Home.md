@@ -30,7 +30,7 @@ https://github.com/CATATAU06/Notebook-Phyton/blob/main/3multiplicador.py
 
 2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
 https://github.com/CATATAU06/Notebook-Phyton/blob/main/4idade.py
-print("Qual sua idade?") idade=input()  x=int(idade) if x >=18: print("Voce é maior de idade") if x <18:   print("Voce é menor de idade")  
+`print("Qual sua idade?")` ` idade=input()` ` x=int(idade)` `if x >=18: print("Voce é maior de idade")` `if x <18:   print("Voce é menor de idade")`  
 
 ## 3 - Game RENPY
 Questões:
