@@ -35,8 +35,20 @@ https://github.com/CATATAU06/Notebook-Phyton/blob/main/4idade.py
 ## 3 - Game RENPY
 Questões:
 
+Questões:
+
 3.1 - O que é RENPY?
 
 R:
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+
+R:
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R:
+
+3.4 - Como exibir a fala do personagem?
+
+R:
