@@ -1,4 +1,4 @@
-**1 - Olá Mundo**
+## 1 - Olá Mundo**
 Este é o exemplo de código em python para exibir uma mensagem na tela:
 
 print("Olá Mundo")
@@ -30,3 +30,12 @@ https://github.com/CATATAU06/Notebook-Phyton/blob/main/3multiplicador.py
 
 2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
 https://github.com/CATATAU06/Notebook-Phyton/blob/main/4idade.py
+
+## 3 - Game RENPY
+Questões:
+
+3.1 - O que é RENPY?
+
+R:
+
+3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
