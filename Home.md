@@ -35,20 +35,22 @@ https://github.com/CATATAU06/Notebook-Phyton/blob/main/4idade.py
 ## 3 - Game RENPY
 Questões:
 
-Questões:
-
 3.1 - O que é RENPY?
 
-R:
+R: OO Ren'Py Visual Novel Engine é uma ferramenta (motor de jogo) de construção de jogos open source que facilita a criação de visual novels, um sub-gênero de jogos de aventura, onde o jogador assume o lugar do personagem principal, cuja, interações se dão mais por escolhas narrativas.
+
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
-R:
+R: Instalando-o pelo site oficial do software, e depois retirando do zip, iremos inicia-lo colocando sua linguagem em português. Logo em seguida clicamos em novo projeto e escolhemos: a pasta, o nome e a cor do projeto. Com tudo pronto o projeto já esta contido em uma pasta com o nome concedido ao tal.
+
+
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R:
+R: define c = Character("NOME")
+
 
 3.4 - Como exibir a fala do personagem?
 
-R:
+R: Utilizamos de um unico caracter para identificar o personagem do jogo assim, quando por exemplo quiser chamar o persona com o caracter X, colocamos de modo assim; X= "Meu nome é Catatau".
