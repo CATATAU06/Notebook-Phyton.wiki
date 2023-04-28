@@ -63,7 +63,7 @@ R: É preciso anunciar qual personagem vai falar usando a letra definida
      c "Meu nome é Ciclano, prazer em conhece-lo Fulano"
 
      "Eu sou o narrador, a fala é dita diretamente sem especificar o personagem"
-##4 - Menu interativo RENPY
+## 4 - Menu interativo RENPY
 4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
 
 R:
