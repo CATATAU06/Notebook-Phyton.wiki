@@ -35,8 +35,6 @@ https://github.com/CATATAU06/Notebook-Phyton/blob/main/4idade.py
 ## 3 - Game RENPY
 Questões:
 
-Questões:
-
 3.1 - O que é RENPY?
 
 R: Renpy é uma Engine(biblioteca) para criação de games do tipo visual novel, utiliza a linguagem python
